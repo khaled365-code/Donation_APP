@@ -34,12 +34,11 @@ class NextAndSkipRow extends StatelessWidget {
           SizedBox(
             height: 52.h,
             child: TextButton(
-                onPressed: () async
+                onPressed: ()
                 {
                   if(pageController.page!.round() ==3)
                     {
                       navigate(route: Routes.createAccountOrSignInScreen, context: context,replaced: true);
-                      await CacheService().setBool(key: AppConstants.onBoardingScreenIsSeen, value: true);
 
                     }
                   pageController.animateToPage(pageController.page!.round()+1, duration: Duration(microseconds: 3000), curve: Curves.easeInOut);

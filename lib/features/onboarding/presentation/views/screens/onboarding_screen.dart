@@ -22,7 +22,6 @@ class OnboardingScreen extends StatelessWidget {
               LogoWithDonationistText(),
               SpaceWidget(height: 13,),
               PageViewBody(),
-
             ],
           ),),
     );

@@ -1,4 +1,5 @@
 import 'package:donationist_app/core/routes/routes.dart';
+import 'package:donationist_app/features/auth/presentation/manager/login_bloc/login_bloc.dart';
 import 'package:donationist_app/features/auth/presentation/manager/take_photo_instructions_bloc/take_photo_instructions_bloc_bloc.dart';
 import 'package:donationist_app/features/auth/presentation/views/screens/fill_your_profile_screen.dart';
 import 'package:donationist_app/features/auth/presentation/views/screens/review_and_confirm_screen.dart';
@@ -25,7 +26,11 @@ class AppRouter {
         return _buildScreen(widget: OnboardingScreen());
 
       case Routes.signInScreen:
-        return _buildScreen(widget: SignInScreen());
+        return _buildScreen(
+          widget: BlocProvider(
+          create: (context) => LoginBloc(),
+          child: SignInScreen(),
+        ));
 
       case Routes.resetPasswordScreen:
         return _buildScreen(widget: ResetPasswordScreen());
@@ -107,9 +112,11 @@ class AppRouter {
     return MaterialPageRoute(builder: (context) => widget, settings: settings);
   }
 
-  static MaterialPageRoute _buildDefaultScreen() => MaterialPageRoute(
-    builder: (context) => Scaffold(
-      body: SafeArea(child: Center(child: Text('Wrong Route!!!!'))),
-    ),
-  );
+  static MaterialPageRoute _buildDefaultScreen() =>
+      MaterialPageRoute(
+        builder: (context) =>
+            Scaffold(
+              body: SafeArea(child: Center(child: Text('Wrong Route!!!!'))),
+            ),
+      );
 }

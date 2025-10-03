@@ -31,6 +31,7 @@ class ImageConstants
   static const String bloodDropIcon='assets/icons/blood_drop_icon.svg';
   static const String miCardIcon='assets/icons/mi_card_icon.svg';
   static const String cameraSmallIcon='assets/icons/camera_icon.svg';
+  static const String invisiblePasswordIcon='assets/icons/invisible_password_icon.svg';
 
 
 
