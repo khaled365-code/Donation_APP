@@ -1,4 +1,5 @@
 import 'package:equatable/equatable.dart';
+import 'package:flutter/cupertino.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:meta/meta.dart';
 
@@ -7,6 +8,11 @@ part 'sign_up_state.dart';
 
 class SignupBloc extends Bloc<SignUpEvent, SignupState> {
 
+
+  TextEditingController emailController = TextEditingController();
+  TextEditingController passwordController=TextEditingController();
+  TextEditingController confirmPassController=TextEditingController();
+  GlobalKey<FormState> signUpFormKey = GlobalKey<FormState>();
 
   SignupBloc() : super(SignupState()) {
     on<SignUpEvent>((event, emit) {

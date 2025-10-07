@@ -43,7 +43,10 @@ class CreateAccountOrSignInScreen extends StatelessWidget {
                     side: BorderSide(color: AppColors.primaryColor, width: 1),
                   ),
                 ),
-                onPressed: () {},
+                onPressed: ()
+                {
+                  navigate(route: Routes.signUpScreen, context: context);
+                },
                 child: Text('Create Account'),
               ),
               SpaceWidget(height: 41),

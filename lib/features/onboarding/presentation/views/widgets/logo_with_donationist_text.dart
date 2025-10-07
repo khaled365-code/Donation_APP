@@ -15,22 +15,5 @@ class LogoWithDonationistText extends StatelessWidget {
       height: 63.h,
         child: SvgPicture.asset(ImageConstants.logoWithAppNameIcon));
 
-
-    //   SizedBox(
-    //   height: 63.h,
-    //   child: Row(
-    //     mainAxisAlignment: MainAxisAlignment.center,
-    //     children:
-    //     [
-    //       Padding(
-    //         padding: const EdgeInsets.symmetric(vertical: 15),
-    //         child: Image.asset(ImageConstants.donationSmallImage),
-    //       ),
-    //       SpaceWidget(width: 5,),
-    //       Text("Donationist",style: TextStyle(fontSize: 20,fontWeight: FontWeight.bold),)
-    //
-    //     ],
-    //   ),
-    // );
   }
 }

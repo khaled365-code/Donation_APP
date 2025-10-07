@@ -7,7 +7,7 @@ import 'package:flutter/material.dart';
 
 import '../../../../../core/widgets/space_widget.dart';
 import '../widgets/logo_with_donationist_text.dart';
-import '../widgets/page_view_body.dart';
+import '../widgets/onboarding_complete_body.dart';
 
 class OnboardingScreen extends StatelessWidget {
   const OnboardingScreen({super.key});
@@ -19,9 +19,10 @@ class OnboardingScreen extends StatelessWidget {
           child: Column(
             children:
             [
+              SpaceWidget(height: 21,),
               LogoWithDonationistText(),
               SpaceWidget(height: 13,),
-              PageViewBody(),
+              OnboardingCompleteBody(),
 
             ],
           ),),

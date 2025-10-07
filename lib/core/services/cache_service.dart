@@ -30,6 +30,30 @@ class CacheService
   }
 
 
+  Future<void> setInt({required String key,required int value}) async
+   {
+     await _sharedPreferences.setInt(key, value);
+   }
+
+
+   int? getInt({required String key})
+   {
+    return _sharedPreferences.getInt(key);
+   }
+
+
+   Future<void> setString({required String key,required String value}) async
+   {
+     await _sharedPreferences.setString(key, value);
+   }
+
+
+   String? getString({required String key})
+   {
+    return _sharedPreferences.getString(key);
+   }
+
+
 
 
 

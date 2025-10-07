@@ -4,7 +4,9 @@
 import 'package:donationist_app/core/common/helper_functions.dart';
 import 'package:donationist_app/core/utils/app_assets.dart';
 import 'package:donationist_app/core/widgets/space_widget.dart';
+import 'package:donationist_app/features/auth/presentation/manager/sign_up_bloc/sign_up_bloc.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../../core/routes/routes.dart';
 import '../../../../../core/utils/app_colors.dart';
@@ -60,9 +62,9 @@ class SignUpScreen extends StatelessWidget {
                         SpaceWidget(height: 22,),
                         SignupEmailTextField(),
                         SpaceWidget(height: 16,),
-                        SignupPasswordTextField(),
+                        SignupPasswordTextField(signupBloc: context.read<SignupBloc>(),),
                         SpaceWidget(height: 16,),
-                        SignupConfirmPasswordTextField(),
+                        SignupConfirmPasswordTextField(signupBloc: context.read<SignupBloc>(),),
                         SpaceWidget(height: 26,),
                         SharedButton(btnText: 'Create Account',
                           onPressedBtn: ()

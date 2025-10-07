@@ -42,7 +42,7 @@ class NextAndSkipRow extends StatelessWidget {
                       await CacheService().setBool(key: AppConstants.onBoardingScreenIsSeen, value: true);
 
                     }
-                  pageController.animateToPage(pageController.page!.round()+1, duration: Duration(microseconds: 3000), curve: Curves.easeInOut);
+                  pageController.animateToPage(pageController.page!.round()+1, duration: Duration(milliseconds: 1000), curve: Curves.easeInOut);
                 },
                 style: TextButton.styleFrom(
                   backgroundColor: AppColors.primaryColor,

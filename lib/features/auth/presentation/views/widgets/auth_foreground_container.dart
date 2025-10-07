@@ -1,3 +1,4 @@
+import 'package:donationist_app/core/utils/app_colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
@@ -17,7 +18,7 @@ class AuthForegroundContainer extends StatelessWidget {
             topRight: Radius.circular(40.r),
           ),
         ),
-        color: Colors.white,
+        color: AppColors.backgroundColors[0],
       ),
       child: child,
     );

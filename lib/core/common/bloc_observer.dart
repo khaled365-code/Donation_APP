@@ -3,23 +3,32 @@ import 'dart:developer';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 class DonationAppBlocObserver extends BlocObserver {
+
+
   @override
   void onChange(BlocBase bloc, Change change) {
-    log('${bloc.runtimeType} is chamged to $change');
+
+    super.onChange(bloc, change);
+    log('${bloc.runtimeType} is changed to $change');
   }
 
   @override
-  void onClose(BlocBase bloc) {
+  void onClose(BlocBase bloc)
+  {
+    super.onClose(bloc);
     log('${bloc.runtimeType} is closed');
   }
 
   @override
   void onCreate(BlocBase bloc) {
+    super.onCreate(bloc);
     log('${bloc.runtimeType} is created');
   }
 
   @override
-  void onError(BlocBase bloc, Object error, StackTrace stackTrace) {
+  void onError(BlocBase bloc, Object error, StackTrace stackTrace)
+  {
+    super.onError(bloc, error, stackTrace);
     log('${bloc.runtimeType} has error and the error is $error');
   }
 }

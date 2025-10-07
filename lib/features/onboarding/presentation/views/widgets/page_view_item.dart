@@ -15,6 +15,7 @@ class PageViewItem extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return SingleChildScrollView(
+      clipBehavior: Clip.none,
       child: Column(
         children:
         [
@@ -26,7 +27,7 @@ class PageViewItem extends StatelessWidget {
           SpaceWidget(height: 32,),
           Padding(
             padding:  EdgeInsetsDirectional.only(start: 35.w,end: 33.w),
-            child: Text(pageViewDataEntity.descText,style: Theme.of(context).textTheme.bodyLarge?.copyWith(
+            child: Text(pageViewDataEntity.subTitle,style: Theme.of(context).textTheme.bodyLarge?.copyWith(
                 color: AppColors.c757575
             ),),
           )
