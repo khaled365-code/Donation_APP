@@ -4,6 +4,7 @@
 
 import 'package:donationist_app/core/utils/app_colors.dart';
 import 'package:donationist_app/core/widgets/space_widget.dart';
+import 'package:donationist_app/features/auth/presentation/views/widgets/control_auth_back_button_position.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../../../../../core/widgets/shared_button.dart';
@@ -24,10 +25,7 @@ class ResetPasswordScreen extends StatelessWidget {
             children:
             [
                AuthBackgroundContainer(),
-               PositionedDirectional(
-                 top:  10,
-                   start: 16,
-                   child: AuthBackButton()),
+               ControlAuthBackButtonPosition(child: AuthBackButton()),
                Align(
                 alignment: AlignmentDirectional.bottomCenter,
                 child: AuthForegroundContainer(

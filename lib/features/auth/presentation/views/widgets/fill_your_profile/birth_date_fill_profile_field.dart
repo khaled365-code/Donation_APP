@@ -15,7 +15,7 @@ class BirthDateFillProfileField extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return CustomOutlinedTextField(
-        contentPadding: EdgeInsetsDirectional.only(top: 11.h,bottom: 12.h,start: 16.w,end: 21.w),
+        contentPadding: EdgeInsetsDirectional.only(top: 11.h,bottom: 12.h,start: 16.w,end: 12.w),
         suffix: SizedBox(
             width: 24,
             child: Center(child: SvgPicture.asset(ImageConstants.calendarIcon))),

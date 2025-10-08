@@ -2,6 +2,7 @@
 
 
 
+import 'package:donationist_app/features/auth/presentation/views/widgets/control_auth_back_button_position.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -32,15 +33,12 @@ class SignUpEmailVerification extends StatelessWidget {
             children:
             [
               AuthBackgroundContainer(),
-              PositionedDirectional(
-                  top:  10,
-                  start: 16,
-                  child: AuthBackButton(
-                    onBackBtnPressed: ()
-                    {
-                      Navigator.pop(context);
-                    },
-                  )),
+              ControlAuthBackButtonPosition(child: AuthBackButton(
+                onBackBtnPressed: ()
+                {
+                  Navigator.pop(context);
+                },
+              ),),
               Align(
                 alignment: AlignmentDirectional.bottomCenter,
                 child: AuthForegroundContainer(

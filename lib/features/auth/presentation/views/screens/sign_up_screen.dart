@@ -5,6 +5,7 @@ import 'package:donationist_app/core/common/helper_functions.dart';
 import 'package:donationist_app/core/utils/app_assets.dart';
 import 'package:donationist_app/core/widgets/space_widget.dart';
 import 'package:donationist_app/features/auth/presentation/manager/sign_up_bloc/sign_up_bloc.dart';
+import 'package:donationist_app/features/auth/presentation/views/widgets/control_auth_back_button_position.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -34,11 +35,8 @@ class SignUpScreen extends StatelessWidget {
           child: Stack(
             children:
             [
-               AuthBackgroundContainer(),
-              PositionedDirectional(
-                  top:  10,
-                  start: 16,
-                  child: AuthBackButton()),
+             AuthBackgroundContainer(),
+              ControlAuthBackButtonPosition(child: AuthBackButton()),
               Align(
                 alignment: AlignmentDirectional.bottomCenter,
                 child: AuthForegroundContainer(

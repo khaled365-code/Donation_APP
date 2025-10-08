@@ -34,13 +34,6 @@ class AppRouter {
       case Routes.resetPasswordScreen:
         return _buildScreen(widget: ResetPasswordScreen());
 
-      case Routes.signUpEmailVerificationScreen:
-        return _buildScreen(
-          widget: BlocProvider.value(
-            value: locator<SignupBloc>(),
-            child: SignUpEmailVerification(),
-          ),
-        );
 
       case Routes.takePhotoOfYourIdScreen:
         return _buildScreen(
@@ -50,11 +43,11 @@ class AppRouter {
           ),
         );
 
-      case Routes.signUpScreen:
+      case Routes.takePhotoOfYourSelfScreen:
         return _buildScreen(
           widget: BlocProvider.value(
-            value: locator<SignupBloc>(),
-            child: SignUpScreen(),
+            value: locator<TakePhotoInstructionsBloc>(),
+            child: TakePhotoOfYourselfScreen(),
           ),
         );
 
@@ -74,6 +67,23 @@ class AppRouter {
           ),
         );
 
+      case Routes.signUpEmailVerificationScreen:
+        return _buildScreen(
+          widget: BlocProvider.value(
+            value: locator<SignupBloc>(),
+            child: SignUpEmailVerification(),
+          ),
+        );
+
+      case Routes.signUpScreen:
+        return _buildScreen(
+          widget: BlocProvider.value(
+            value: locator<SignupBloc>(),
+            child: SignUpScreen(),
+          ),
+        );
+
+
       case Routes.fillYourProfileScreen:
         return _buildScreen(
           widget: BlocProvider.value(
@@ -91,13 +101,6 @@ class AppRouter {
       case Routes.createAccountOrSignInScreen:
         return _buildScreen(widget: CreateAccountOrSignInScreen());
 
-      case Routes.takePhotoOfYourSelfScreen:
-        return _buildScreen(
-          widget: BlocProvider.value(
-            value: locator<TakePhotoInstructionsBloc>(),
-            child: TakePhotoOfYourselfScreen(),
-          ),
-        );
 
       default:
         return _buildDefaultScreen();

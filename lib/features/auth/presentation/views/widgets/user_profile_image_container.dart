@@ -25,8 +25,8 @@ class UserProfileImageContainer extends StatelessWidget {
               shape: OvalBorder()),
         ),
         PositionedDirectional(
-          bottom: 0,
-            end: 5,
+          bottom: .33,
+            end: .33,
             child: Stack(
               children: [
                 Container(
@@ -35,7 +35,7 @@ class UserProfileImageContainer extends StatelessWidget {
                   height: 22.4.h,
                   decoration: BoxDecoration(
                     color: Colors.white,
-                    borderRadius: BorderRadius.circular(36.3.r)
+                    borderRadius: BorderRadius.circular(36.36.r)
                   ),
                   child: Container(
                     decoration: ShapeDecoration(
@@ -45,8 +45,8 @@ class UserProfileImageContainer extends StatelessWidget {
                   ),
                 ),
                 PositionedDirectional(
-                  bottom: 2,
-                  end: 0,
+                  bottom: 1.39,
+                  end: 1.8,
                   child: SvgPicture.asset(ImageConstants.penIcon)
                 )
               ],

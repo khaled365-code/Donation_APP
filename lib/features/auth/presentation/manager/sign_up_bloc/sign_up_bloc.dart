@@ -19,17 +19,17 @@ class SignupBloc extends Bloc<SignUpEvent, SignupState> {
 
     if(event is IncreaseCurrentSignupProcessPage)
       {
-        if(state.currentSignUpProcessPage! < 2)
+        if(state.currentSignUpProcessPage < 2)
           {
-            emit(state.copyWith(currentSignUpProcessPage: state.currentSignUpProcessPage!+1));
+            emit(state.copyWith(currentSignUpProcessPage: state.currentSignUpProcessPage+1));
           }
       }
 
     if(event is DecreaseCurrentSignupProcessPage)
     {
-      if(state.currentSignUpProcessPage! > 0)
+      if(state.currentSignUpProcessPage > 0)
         {
-          emit(state.copyWith(currentSignUpProcessPage: state.currentSignUpProcessPage!-1));
+          emit(state.copyWith(currentSignUpProcessPage: state.currentSignUpProcessPage-1));
         }
     }
 

@@ -1,5 +1,6 @@
 import 'package:donationist_app/core/common/helper_functions.dart';
 import 'package:donationist_app/core/routes/routes.dart';
+import 'package:donationist_app/features/auth/presentation/views/widgets/control_auth_back_button_position.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -31,9 +32,7 @@ class FillYourProfileScreen extends StatelessWidget {
         child: Stack(
           children: [
             AuthBackgroundContainer(),
-            PositionedDirectional(
-              top: 10,
-              start: 16,
+            ControlAuthBackButtonPosition(
               child: AuthBackButton(
                 onBackBtnPressed: () {
                   Navigator.pop(context);

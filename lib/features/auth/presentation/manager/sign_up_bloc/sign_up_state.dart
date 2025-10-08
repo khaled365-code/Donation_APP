@@ -2,7 +2,7 @@ part of 'sign_up_bloc.dart';
 
 final class SignupState extends Equatable {
 
-  final int? currentSignUpProcessPage;
+  final int currentSignUpProcessPage;
 
 
   const SignupState({this.currentSignUpProcessPage=0});

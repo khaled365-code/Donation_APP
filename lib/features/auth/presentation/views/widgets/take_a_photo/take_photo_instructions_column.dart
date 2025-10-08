@@ -16,7 +16,7 @@ class TakePhotoInstructionsColumn extends StatelessWidget {
         var value = item.value;
         return index == 1
             ? Padding(
-                padding: EdgeInsets.symmetric(vertical: 14.h),
+                padding: EdgeInsets.symmetric(vertical: 18.h),
                 child: TakePhotoInstructionRow(
                   takeIdPhotoInstructionsEntity: value,
                 ),

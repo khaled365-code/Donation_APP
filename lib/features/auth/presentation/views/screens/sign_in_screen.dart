@@ -7,6 +7,8 @@ import 'package:donationist_app/core/routes/routes.dart';
 import 'package:donationist_app/core/widgets/shared_button.dart';
 import 'package:donationist_app/core/widgets/space_widget.dart';
 import 'package:donationist_app/features/auth/presentation/manager/login_bloc/login_bloc.dart';
+import 'package:donationist_app/features/auth/presentation/views/widgets/auth_back_button.dart';
+import 'package:donationist_app/features/auth/presentation/views/widgets/control_auth_back_button_position.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -33,6 +35,7 @@ class SignInScreen extends StatelessWidget {
             children:
             [
               AuthBackgroundContainer(),
+              ControlAuthBackButtonPosition(child: AuthBackButton()),
               Align(
                 alignment: AlignmentDirectional.bottomCenter,
                 child: AuthForegroundContainer(
@@ -65,7 +68,13 @@ class SignInScreen extends StatelessWidget {
                             },
                             child: Align(
                               alignment: AlignmentDirectional.centerEnd,
-                              child: Text('Forgot Password',style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                              child: Text('Forgot Password',
+                                overflow: TextOverflow.clip,
+                                style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                                decoration: TextDecoration.underline,
+                                decorationColor: AppColors.primaryColor,
+                                decorationStyle: TextDecorationStyle.solid,
+                                decorationThickness: 1,
                                 color: AppColors.primaryColor
                               ),),
                             ),
@@ -87,7 +96,8 @@ class SignInScreen extends StatelessWidget {
                           FirstAndSecondTextParts(
                             firstText: 'Don\'t have an account?',
                             secText: 'Sign Up ',
-                            onSecTextPressed: (){
+                            onSecTextPressed: ()
+                            {
                               navigate(route: Routes.signUpScreen, context: context);
                             },
                           )

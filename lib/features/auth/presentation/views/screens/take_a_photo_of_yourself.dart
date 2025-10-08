@@ -6,6 +6,7 @@ import 'package:donationist_app/features/auth/domain/entities/take_id_photo_inst
 import 'package:donationist_app/features/auth/presentation/manager/take_photo_instructions_bloc/take_photo_instructions_bloc_bloc.dart';
 import 'package:donationist_app/features/auth/presentation/views/widgets/auth_background_container.dart';
 import 'package:donationist_app/features/auth/presentation/views/widgets/auth_foreground_container.dart';
+import 'package:donationist_app/features/auth/presentation/views/widgets/control_auth_back_button_position.dart';
 import 'package:donationist_app/features/auth/presentation/views/widgets/take_a_photo/take_photo_indicator_steps.dart';
 import 'package:donationist_app/features/auth/presentation/views/widgets/take_a_photo/take_photo_instructions_column.dart';
 import 'package:flutter/material.dart';
@@ -40,18 +41,15 @@ class TakePhotoOfYourselfScreen extends StatelessWidget {
         child: Stack(
           children: [
             AuthBackgroundContainer(),
-            PositionedDirectional(
-              top: 10,
-              start: 16,
+            ControlAuthBackButtonPosition(
               child: AuthBackButton(
-                onBackBtnPressed: () {
-                  Navigator.pop(context);
-                  context.read<TakePhotoInstructionsBloc>().add(
-                    DecreaseTakePhotoInstructionsPageEvent(),
-                  );
-                },
-              ),
-            ),
+              onBackBtnPressed: () {
+                Navigator.pop(context);
+                context.read<TakePhotoInstructionsBloc>().add(
+                  DecreaseTakePhotoInstructionsPageEvent(),
+                );
+              },
+            ),),
             Align(
               alignment: AlignmentDirectional.bottomCenter,
               child: AuthForegroundContainer(

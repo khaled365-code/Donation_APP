@@ -3,6 +3,7 @@ import 'package:donationist_app/features/auth/presentation/manager/take_photo_in
 import 'package:donationist_app/features/auth/presentation/views/widgets/auth_back_button.dart';
 import 'package:donationist_app/features/auth/presentation/views/widgets/auth_background_container.dart';
 import 'package:donationist_app/features/auth/presentation/views/widgets/auth_foreground_container.dart';
+import 'package:donationist_app/features/auth/presentation/views/widgets/control_auth_back_button_position.dart';
 import 'package:donationist_app/features/auth/presentation/views/widgets/take_a_photo/take_photo_indicator_steps.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -18,18 +19,14 @@ class ReviewAndConfirmScreen extends StatelessWidget {
         child: Stack(
           children: [
             AuthBackgroundContainer(),
-            PositionedDirectional(
-              top: 10,
-              start: 16,
-              child: AuthBackButton(
-                onBackBtnPressed: () {
-                  Navigator.pop(context);
-                  context.read<TakePhotoInstructionsBloc>().add(
-                    DecreaseTakePhotoInstructionsPageEvent(),
-                  );
-                },
-              ),
-            ),
+            ControlAuthBackButtonPosition(child: AuthBackButton(
+              onBackBtnPressed: () {
+                Navigator.pop(context);
+                context.read<TakePhotoInstructionsBloc>().add(
+                  DecreaseTakePhotoInstructionsPageEvent(),
+                );
+              },
+            ),),
             Align(
               alignment: AlignmentDirectional.bottomCenter,
               child: AuthForegroundContainer(

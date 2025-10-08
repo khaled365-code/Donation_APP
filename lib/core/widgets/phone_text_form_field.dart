@@ -4,7 +4,9 @@
 import 'package:donationist_app/core/widgets/space_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
+import '../utils/app_assets.dart';
 import '../utils/app_colors.dart';
 
 class PhoneTextFormField extends StatelessWidget {
@@ -31,9 +33,14 @@ class PhoneTextFormField extends StatelessWidget {
           [
             DropdownButton(
                 underline: SizedBox.shrink(),
-                items: [DropdownMenuItem(
+                icon: Padding(
+                  padding: const EdgeInsetsDirectional.only(start: 10.5),
+                  child: SvgPicture.asset(ImageConstants.arrowDownBlackIcon),
+                ),
+                items: [
+                DropdownMenuItem(
                 child: Text('data'))], onChanged: (value){}),
-            SpaceWidget(width: 4.6,),
+            SpaceWidget(width: 16.28,),
             Container(
                 height: 55.h-(16.h+15.h),
                 width: 2,
